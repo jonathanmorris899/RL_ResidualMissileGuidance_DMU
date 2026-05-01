@@ -1,0 +1,21 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "shell",
+            "label": "C/C++: g++ build pybind module",
+            "command": "g++ -fdiagnostics-color=always -O3 -Wall -shared -std=c++17 -fPIC $(python3 -m pybind11 --includes) $(python3-config --includes) ${workspaceFolder}/PyEnv.cpp -o ${workspaceFolder}/py6dof$(python3-config --extension-suffix) -I${workspaceFolder}/include -I/usr/local/include/eigen3 -undefined dynamic_lookup",
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "detail": "compiler: /usr/bin/g++ (Pybind11)"
+        }
+    ]
+}

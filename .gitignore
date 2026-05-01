@@ -1,0 +1,22 @@
+# Python junk
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+
+# C++ Build junk
+build/
+bin/
+*.so
+*.dylib
+*.exe
+*.o
+
+# Simulation Data
+Debug/
+*.csv
+*.pth
+ppo_missile_logs/
+*.zip
+
+missile_tensorboard/
